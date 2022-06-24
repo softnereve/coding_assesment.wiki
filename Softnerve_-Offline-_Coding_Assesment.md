@@ -1,6 +1,6 @@
 Softnerve Tech Assement 
 Time Duration : 8 hrs
-# Submission Guideline : Test against the given TC and submit the source code for review in doc format 
+# Submission Guideline : Test against the given TC and submit the source code for review in your git url
 
 Coding language to be used : Java ,C++ ,Python
 
