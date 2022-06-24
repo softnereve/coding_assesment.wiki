@@ -11,6 +11,7 @@ array if there is no element greater than it on the right side.
 #Test case
 int arr[] = {7, 10, 4, 10, 6, 5, 2}, n = 7;
 10 6 5 2
+
 Constraint
 Please submit the optimize approach in 0(n)
 
@@ -29,7 +30,8 @@ Note that buying on day 2 and selling on day 1 is not allowed because you must b
 Input: prices = [7,6,4,3,1]
 Output: 0
 Explanation: In this case, no transactions are done and the max profit = 0.
-Constraints:
+
+Constrains:
 1 <= prices.length <= 105
 0 <= prices[i] <= 104
 
