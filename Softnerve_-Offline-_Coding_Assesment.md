@@ -2,7 +2,7 @@
 ## Time Duration : 8 hrs
 # Submission Guideline : Test against the given TC and submit the source code for review in your git url
 
-Coding language to be used : Java ,C++ ,Python
+Coding language to be used : Java ,C++ ,Python,node.js
 
 **Question 1 : Leader in the Array**
 Given a unsorted array, kindly find the leader in array . An element is called the leader of an 
