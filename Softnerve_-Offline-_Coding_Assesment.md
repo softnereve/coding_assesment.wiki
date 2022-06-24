@@ -26,7 +26,8 @@ Input: prices = [7,1,5,3,6,4]
 Output: 5
 
 Explanation: Buy on day 2 (price = 1) and sell on day 2 (price = 5), profit = 5-1 = 4.Bying again at day 3(price=3) and selling at Day 4(price=6) = 6-3 =3 : Total = 4 +3 = 7 
-Note that buying on day 2 and selling on day 1 is not allowed because you must buy before you sell
+Note that buying on day 2 and selling on day 1 is not allowed because you must buy before you sell.
+
 Input: prices = [7,6,4,3,1]
 Output: 0
 Explanation: In this case, no transactions are done and the max profit = 0.
@@ -39,8 +40,7 @@ Constrains:
 
 **Question 3:Sum of All Subset XOR Totals**
 
-The XOR total of an array is defined as the bitwise XOR of all its elements, or 0 if the array is 
-empty.
+The XOR total of an array is defined as the bitwise XOR of all its elements, or 0 if the array is empty.
 For example, the XOR total of the array [2,5,6] is 2 XOR 5 XOR 6 = 1.
 Given an array nums, return the sum of all XOR totals for every subset of nums.
 Note: Subsets with the same elements should be counted multiple times.
